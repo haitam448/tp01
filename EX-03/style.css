@@ -10,6 +10,6 @@ p[lang|="fr"] {
  border: 3px solid red;
 }
 
-title*="important"] {
- background: yellow;
+[title*="important"] {
+    background: yellow;
 }
