@@ -1,0 +1,46 @@
+/* Liens téléphoniques */
+a[href^="tel:"] {
+    color: green;
+    font-weight: bold;
+}
+
+/* Liens email */
+a[href^="mailto:"] {
+    color: purple;
+}
+
+/* Liens PDF */
+a[href$=".pdf"] {
+    color: red;
+}
+
+/* Liens urgents */
+a[href*="urgence"] {
+    background-color: yellow;
+}
+
+/* Éléments avec info-bulle */
+[title] {
+    text-decoration: underline dotted;
+}
+
+/* Services avec état critique */
+[data-etat="critique"] {
+    background-color: pink;
+}
+
+/* Service fermé */
+[data-etat="ferme"] {
+    color: gray;
+}
+
+/* Textes en arabe */
+[lang="ar"], [lang="ar-MA"] {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Champ réservé aux nombres */
+input[type="number"] {
+    border: 2px solid blue;
+}
